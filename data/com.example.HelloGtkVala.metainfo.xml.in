@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.example.HelloGtkVala</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Hello GTK Vala</name>
+  <summary>A GTK4/Adwaita hello world application</summary>
+  <description>
+    <p>
+      A simple hello world application built with GTK4, Adwaita, Vala, and Blueprint.
+    </p>
+  </description>
+
+  <developer id="com.example">
+    <name>Developer</name>
+  </developer>
+
+  <launchable type="desktop-id">com.example.HelloGtkVala.desktop</launchable>
+
+  <url type="homepage">https://example.com</url>
+  <url type="bugtracker">https://example.com/issues</url>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="0.1.0" date="2026-01-01">
+      <description>
+        <p>Initial release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

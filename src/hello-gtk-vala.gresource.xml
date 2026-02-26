@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/com/example/HelloGtkVala">
+    <file preprocess="xml-stripblanks">window.ui</file>
+  </gresource>
+  <gresource prefix="/com/example/HelloGtkVala/icons/scalable/apps">
+    <file preprocess="xml-stripblanks" alias="com.example.HelloGtkVala.svg">../data/icons/hicolor/scalable/apps/com.example.HelloGtkVala.svg</file>
+  </gresource>
+</gresources>

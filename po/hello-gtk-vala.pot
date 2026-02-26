@@ -1,0 +1,54 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the hello-gtk-vala package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: hello-gtk-vala\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-26 14:39-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: data/com.example.HelloGtkVala.desktop.in:3
+#: data/com.example.HelloGtkVala.metainfo.xml.in:7 src/window.blp:7
+msgid "Hello GTK Vala"
+msgstr ""
+
+#: data/com.example.HelloGtkVala.desktop.in:4
+#: data/com.example.HelloGtkVala.metainfo.xml.in:8
+msgid "A GTK4/Adwaita hello world application"
+msgstr ""
+
+#: data/com.example.HelloGtkVala.metainfo.xml.in:10
+msgid ""
+"A simple hello world application built with GTK4, Adwaita, Vala, and "
+"Blueprint."
+msgstr ""
+
+#: data/com.example.HelloGtkVala.metainfo.xml.in:16
+msgid "Developer"
+msgstr ""
+
+#: data/com.example.HelloGtkVala.metainfo.xml.in:29
+msgid "Initial release."
+msgstr ""
+
+#: src/window.blp:16
+msgid "Menu"
+msgstr ""
+
+#: src/window.blp:28
+msgid "Hello, World Yo@!"
+msgstr ""
+
+#: src/window.blp:40
+msgid "About Hello GTK Vala"
+msgstr ""

@@ -1,0 +1,44 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $HelloGtkValaWindow: Adw.ApplicationWindow {
+  default-width: 600;
+  default-height: 400;
+  title: _("Hello GTK Vala");
+
+  content: Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar {
+      [end]
+      Gtk.MenuButton {
+        primary: true;
+        icon-name: "open-menu-symbolic";
+        tooltip-text: _("Menu");
+        menu-model: primary_menu;
+      }
+    }
+
+    content: Gtk.Box {
+      orientation: vertical;
+      halign: center;
+      valign: center;
+      spacing: 12;
+
+      Gtk.Label label {
+        label: _("Hello, World Yo@!");
+        styles [
+          "title-1",
+        ]
+      }
+    };
+  };
+}
+
+menu primary_menu {
+  section {
+    item {
+      label: _("About Hello GTK Vala");
+      action: "app.about";
+    }
+  }
+}

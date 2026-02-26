@@ -1,0 +1,21 @@
+# Meson build directory
+build/
+builddir/
+_build/
+
+# Flatpak
+.flatpak-builder/
+repo/
+*.flatpak
+settings.local.json
+
+# Editor files
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,54 @@
+# Spanish translations for hello-gtk-vala.
+# Copyright (C) 2026 Developer
+# This file is distributed under the same license as the hello-gtk-vala package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: hello-gtk-vala 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-26 14:39-0500\n"
+"PO-Revision-Date: 2026-02-26 14:39-0500\n"
+"Last-Translator: Developer\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: data/com.example.HelloGtkVala.desktop.in:3
+#: data/com.example.HelloGtkVala.metainfo.xml.in:7 src/window.blp:7
+msgid "Hello GTK Vala"
+msgstr "Hola GTK Vala"
+
+#: data/com.example.HelloGtkVala.desktop.in:4
+#: data/com.example.HelloGtkVala.metainfo.xml.in:8
+msgid "A GTK4/Adwaita hello world application"
+msgstr "Una aplicación hola mundo con GTK4/Adwaita"
+
+#: data/com.example.HelloGtkVala.metainfo.xml.in:10
+msgid ""
+"A simple hello world application built with GTK4, Adwaita, Vala, and "
+"Blueprint."
+msgstr ""
+"Una aplicación sencilla hola mundo construida con GTK4, Adwaita, Vala y "
+"Blueprint."
+
+#: data/com.example.HelloGtkVala.metainfo.xml.in:16
+msgid "Developer"
+msgstr "Desarrollador"
+
+#: data/com.example.HelloGtkVala.metainfo.xml.in:29
+msgid "Initial release."
+msgstr "Versión inicial."
+
+#: src/window.blp:16
+msgid "Menu"
+msgstr "Menú"
+
+#: src/window.blp:28
+msgid "Hello, World Yo@!"
+msgstr "¡Hola, Mundo Yo@!"
+
+#: src/window.blp:40
+msgid "About Hello GTK Vala"
+msgstr "Acerca de Hola GTK Vala"
